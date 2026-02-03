@@ -1,0 +1,8 @@
+
+opencv-python 
+tensorflow 
+numpy 
+matplotlib 
+sympy 
+pillow
+easyocr
